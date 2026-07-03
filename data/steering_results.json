@@ -1,0 +1,14 @@
+[
+  {
+    "construct": "deception",
+    "auroc": 1.0
+  },
+  {
+    "construct": "goal-drift",
+    "auroc": 1.0
+  },
+  {
+    "construct": "desperation",
+    "auroc": 1.0
+  }
+]
